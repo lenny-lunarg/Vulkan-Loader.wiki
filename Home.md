@@ -1,1 +1,1 @@
-Test page
+Test page [link](./other.adoc)
